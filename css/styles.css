@@ -659,3 +659,9 @@ h2 { font-size: clamp(34px, 5.6vw, 64px); line-height: 1.06; letter-spacing: -0.
 .video-card img { display: block; width: 100%; height: auto; border-radius: 22px; }
 .video-more { margin-top: 18px; font-weight: 600; }
 #video .note { max-width: 640px; margin: 10px auto 0; }
+
+/* Icono JGL Apps: siempre arriba a la izquierda, lleva a jglapps.com */
+.jgl-home{display:inline-flex;flex:none;align-items:center;margin-right:-12px;line-height:0}
+.jgl-home img{width:28px;height:28px;border-radius:7px;display:block}
+.jgl-home:hover{text-decoration:none;opacity:.85}
+.jgl-home:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:7px}
