@@ -672,3 +672,17 @@ h2 { font-size: clamp(34px, 5.6vw, 64px); line-height: 1.06; letter-spacing: -0.
 @media (prefers-color-scheme: dark) {
   .btn:not(.btn-ghost):not(.btn-donate):not(.btn-soon):not(.btn-paypal), .skip, .soon-badge, .ftab[aria-selected="true"], .thanks-steps li::before, .flow-n, .nav-js .nav.open .nav-links a.menu-only { background-color: #0071e3; color: #fff; }
 }
+
+/* Teléfono angosto: nada debe ensanchar la página */
+.hero-shot { overflow-x: clip; }
+.doc p, .doc li { overflow-wrap: anywhere; }
+@media (max-width: 360px) {
+  .nav-end { gap: 6px; }
+  .nav-end > a.btn { display: none !important; }
+  .nav-in { gap: 6px; padding-left: 10px; padding-right: 10px; }
+  .lang-toggle a, .lang-toggle span { padding-left: 8px; padding-right: 8px; }
+  .nav .brand { font-size: 15px; white-space: nowrap; }
+  .demo-phone, .demo-stage, .demo-bar, .show-item { min-width: 0; max-width: 100%; }
+  .demo-bar { flex-wrap: wrap; justify-content: center; }
+  .price-card .amount { font-size: 2.5rem; overflow-wrap: anywhere; }
+}
