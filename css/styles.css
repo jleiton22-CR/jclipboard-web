@@ -640,16 +640,18 @@ h2 { font-size: clamp(34px, 5.6vw, 64px); line-height: 1.06; letter-spacing: -0.
 
 /* Sync between devices: the same notes on both screens. */
 .tagline a{color:inherit}
-.sync-pair{display:grid;grid-template-columns:minmax(0,2.6fr) auto minmax(0,1fr);gap:20px;align-items:center;margin:36px 0}
+.sync-fig{margin:36px 0}
+.sync-pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;align-items:center;margin:0 auto 28px}
 .sync-pair img{width:100%;height:auto}
-.sync-pair .sync-mac{border-radius:14px}
-.sync-pair .sync-ios{max-width:260px;border-radius:28px;justify-self:center}
+.sync-macs img{border-radius:14px}
+.sync-phones{max-width:560px}
+.sync-phones img{max-width:220px;border-radius:28px;justify-self:center}
 .sync-link{font-size:40px;line-height:1;color:var(--accent,#2f7cf6)}
-.sync-pair figcaption{grid-column:1/-1;text-align:center}
+.sync-fig figcaption{text-align:center}
+#devices .sync-warn{max-width:720px;margin:18px auto 0;padding:14px 18px;border:1px solid var(--accent,#2f7cf6);border-radius:14px;font-size:15px;line-height:1.5;text-align:center}
 #devices h3.plat-h{margin:56px 0 0;text-align:center}
 #devices .sync-steps{grid-template-columns:repeat(2,1fr);margin-top:24px}
-@media (max-width:760px){#devices .sync-steps{grid-template-columns:1fr}.sync-pair{grid-template-columns:1fr;justify-items:center}.sync-link{transform:rotate(90deg)}.sync-pair .sync-ios{max-width:220px}}
-#devices .sync-steps+.note{margin-top:20px;text-align:center}
+@media (max-width:760px){#devices .sync-steps{grid-template-columns:1fr}.sync-macs{grid-template-columns:1fr;justify-items:center}.sync-macs .sync-link{transform:rotate(90deg)}.sync-phones{gap:10px}.sync-phones .sync-link{font-size:28px}}
 
 /* Launch news and intro video */
 .news { margin: 0 0 18px; }
